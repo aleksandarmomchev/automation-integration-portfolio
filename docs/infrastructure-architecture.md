@@ -2,7 +2,7 @@
 
 ## Overview
 
-AI Tuning is an independent, pre-revenue technical project built around self-hosted automation, local AI services and supporting web infrastructure.
+AI Tuning is an independently developed technical platform built around self-hosted automation, local AI services and supporting web infrastructure.
 
 The environment is designed and maintained personally by Aleksandar Momchev.
 
