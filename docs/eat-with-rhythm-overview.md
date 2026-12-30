@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Eat With Rhythm is an independently developed, pre-revenue digital food-content and website-automation project created by Aleksandar Momchev and Zlatina Manolova.
+Eat With Rhythm is an independently developed digital food-content and website-automation project created by Aleksandar Momchev and Zlatina Manolova.
 
 The project combines:
 
@@ -27,7 +27,7 @@ The public website and core owned application services run on infrastructure con
 
 External services such as Google Sheets and social-media APIs are connected to the self-hosted platform through authenticated integrations.
 
-Eat With Rhythm currently has no paid clients, commercial customer deployments, paid subscribers or project revenue.
+This overview documents the independently developed Eat With Rhythm platform and its engineering, rather than an external client case study.
 
 ## Public Links
 
@@ -1570,7 +1570,7 @@ Responsibilities include:
 
 Zlatina Manolova provides the food, recipe, visual and practical-reader direction.
 
-No paid client team, employee, contractor or commercial customer deployment is represented as having performed this work.
+The engineering and content responsibilities are attributed to the respective project collaborators.
 
 ## Project Status and Boundaries
 
@@ -1578,7 +1578,6 @@ Eat With Rhythm is:
 
 - an active independent project
 - self-hosted
-- pre-revenue
 - independently maintained
 - a practical food-content platform
 - a WordPress project
@@ -1588,7 +1587,6 @@ Eat With Rhythm is:
 - not a personalised diet service
 - not a weight-loss programme
 - not a clinical service
-- not a completed commercial customer deployment
 
 The email-list interface and some social integrations may remain staged until final provider configuration and end-to-end verification are complete.
 
