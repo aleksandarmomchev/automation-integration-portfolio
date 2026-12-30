@@ -2,9 +2,9 @@
 
 Automation and integration specialist focused on self-hosted systems, n8n workflows, REST APIs, Linux infrastructure, WordPress operations and private AI services.
 
-This portfolio documents independent technical projects developed and maintained through Sandrex Group EOOD / AI Tuning.
+This portfolio documents independently developed and operated systems by Aleksandar Momchev through Sandrex Group EOOD, including AI Pipelines and AI Tuning.
 
-The projects are active technical implementations and demonstrations. They are currently pre-revenue and do not represent completed paid client deployments.
+The projects showcase hands-on engineering through real-world implementations, complex integrations and self-hosted infrastructure. They are independent project examples, rather than external client case studies.
 
 ## Technical Focus
 
@@ -29,6 +29,14 @@ The projects are active technical implementations and demonstrations. They are c
 - Telegram and social-platform integrations
 
 ## Featured Projects
+
+### AI Pipelines
+
+**AI workflow automation, controlled agentic systems and integration engineering**
+
+AI Pipelines focuses on workflow design, integration, reliability, diagnostic assessment and controlled AI automation.
+
+- Website: https://aipipelines.tech/
 
 ### AI Tuning
 
@@ -56,8 +64,7 @@ The appointment workflow connects the self-hosted booking platform, MySQL and n8
 
 External services such as Cloudflare, Google Calendar, Google Meet and email delivery are integrations. They do not host the core AI Tuning platform.
 
-- Website: https://aituning.io
-- Booking platform: https://book.aituning.io/index.php/?service=1
+- Website: https://aituning.tech/
 - GitHub organisation: https://github.com/AITuningEU
 - [Detailed AI Tuning overview](docs/ai-tuning-overview.md)
 - [Infrastructure architecture](docs/infrastructure-architecture.md)
@@ -169,8 +176,6 @@ The documented workflows demonstrate:
 - failure-state recording
 
 The public portfolio does not include raw n8n workflow exports because they contain operational identifiers, credentials, private paths and infrastructure details.
-
-- [n8n workflow examples](docs/n8n-workflow-examples.md)
 
 ## Infrastructure Experience
 
@@ -295,7 +300,7 @@ Troubleshooting work includes:
 - [Eat With Rhythm overview](docs/eat-with-rhythm-overview.md)
 - [WaveFibs overview](docs/wavefibs-overview.md)
 - [Infrastructure architecture](docs/infrastructure-architecture.md)
-- [n8n workflow examples](docs/n8n-workflow-examples.md)
+- [n8n workflow experience](#n8n-workflow-experience)
 - [Troubleshooting examples](docs/troubleshooting-examples.md)
 
 ## Security and Public Documentation
@@ -332,24 +337,21 @@ These are independent technical projects developed from March 2025 to the presen
 
 Current status:
 
-- active development
-- independently maintained
-- pre-revenue
-- no paid clients
-- no commercial customer deployments
-- no employees or contractors
+- active development and independent maintenance
+- technical implementations, operational workflows and documented demonstrations
+- clear distinction between operational, experimental and planned capabilities
 - no claims of guaranteed regulatory, financial or health outcomes
 
-## Professional Objective
+## Professional Collaboration
 
-Seeking a fully remote role involving:
+Open to B2B engineering engagements and remote roles involving:
 
 - automation and API integration
 - n8n workflow development
 - technical implementation
 - technical support
 - WordPress operations
-- Linux and junior infrastructure
+- Linux infrastructure and self-hosted services
 - AI workflow operations
 - website and content operations
 - technical SEO
@@ -360,11 +362,9 @@ Open to:
 - permanent employment
 - contract work
 - B2B engagement
-- temporary roles
-- junior or associate roles
-- paid trainee opportunities
+- project-based engagements
 
-Available immediately for up to 40 hours per week.
+Availability and scope are agreed for each engagement.
 
 Based in Varna, Bulgaria.
 
@@ -372,9 +372,10 @@ Eligible to work in the United Kingdom under Settled Status without employer spo
 
 ## Contact
 
+- AI Pipelines: https://aipipelines.tech/
 - Email: amomchev@zoho.com
 - LinkedIn: https://www.linkedin.com/in/aleksandar-momchev-700885144
 - GitHub: https://github.com/aleksandarmomchev
-- AI Tuning: https://aituning.io
+- AI Tuning: https://aituning.tech/
 - WaveFibs: https://wavefibs.com
 - Eat With Rhythm: https://eatwithrhythm.com
