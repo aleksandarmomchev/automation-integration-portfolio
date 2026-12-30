@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-AI Tuning is an independently developed, pre-revenue technical project created and operated by Aleksandar Momchev through Sandrex Group EOOD in Varna, Bulgaria.
+AI Tuning is an independently developed technical project created and operated by Aleksandar Momchev through Sandrex Group EOOD in Varna, Bulgaria.
 
 The project demonstrates the design, deployment and operation of a self-hosted technical platform combining:
 
@@ -23,14 +23,12 @@ The core platform and all owned application services run on infrastructure confi
 
 Selected external services are integrated through APIs or secure network services, but the primary website, booking system, analytics platform, automation platform, databases and AI services are self-hosted.
 
-AI Tuning currently has no paid clients, commercial customer deployments or revenue-generating production installations.
+This overview documents an independently operated platform and its technical capabilities, rather than external client case studies.
 
 ## Public Links
 
-- Website: https://aituning.io
-- Booking system: https://book.aituning.io/index.php/?service=1
+- Website: https://aituning.tech/
 - GitHub organisation: https://github.com/AITuningEU
-- Public contact: hello@aituning.io
 
 ## Project Purpose
 
@@ -257,7 +255,7 @@ The site presents private AI and automation services for areas such as:
 - private knowledge systems
 - workflow automation
 
-These are service capabilities and designed use cases. They are not presented as completed paid client deployments.
+These are service capabilities and designed use cases, not external client case studies.
 
 ## WordPress Administration Responsibilities
 
@@ -354,11 +352,7 @@ The platform is described as GDPR-oriented rather than making an unsupported cla
 
 ## Self-Hosted Booking Platform
 
-The AI Tuning booking system runs at:
-
-https://book.aituning.io/index.php/?service=1
-
-The booking platform is a self-hosted Easy!Appointments installation running on AI Tuning infrastructure.
+The documented booking platform is a self-hosted Easy!Appointments installation on AI Tuning infrastructure. The former public booking address is no longer listed here.
 
 It is not a fully hosted scheduling SaaS service.
 
@@ -1138,7 +1132,7 @@ Responsibilities include:
 - documentation
 - maintenance
 
-No employees, contractors or paid client teams are represented as having performed this work.
+The engineering responsibilities described above are Aleksandar Momchev's own work.
 
 ## Project Status and Boundaries
 
@@ -1147,15 +1141,12 @@ AI Tuning is an active independent technical project.
 It is:
 
 - self-hosted
-- pre-revenue
 - independently maintained
 - used for technical development and demonstration
-- not a paid client implementation
-- not evidence of completed commercial customer deployments
 - not presented as legal certification
 - not presented as guaranteed regulatory compliance
 
-The project demonstrates practical technical capability rather than a history of paid consulting engagements.
+The project demonstrates practical technical capability through its independent architecture, integrations and operation.
 
 ## Public Documentation Boundaries
 
@@ -1193,7 +1184,7 @@ AI Tuning demonstrates hands-on experience relevant to roles involving:
 - implementation support
 - technical support
 - Linux administration
-- junior infrastructure
+- Linux infrastructure engineering
 - Docker
 - WordPress operations
 - technical SEO
