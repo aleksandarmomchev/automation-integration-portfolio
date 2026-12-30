@@ -25,7 +25,7 @@ The project combines:
 
 WaveFibs is a personal technical and educational project.
 
-It has no paid clients, commercial customer deployments, managed trading accounts, customer funds or automated exchange-order execution.
+It does not operate managed trading accounts, handle customer funds or execute exchange orders automatically.
 
 The platform publishes informational market analysis and technical signals. It does not provide personalised financial advice, portfolio management, custody, automated trading or copy trading.
 
@@ -958,7 +958,7 @@ Telegram messages can include:
 - website link
 - inline buttons
 
-The presence of premium-labelled workflows does not establish that paid subscribers or commercial subscriptions exist.
+Premium-labelled workflows describe configuration and distribution paths; they should not be interpreted as evidence of subscription activity.
 
 ## Market Overview Workflow
 
@@ -1402,7 +1402,7 @@ Personal responsibilities include:
 - documentation
 - maintenance
 
-No paid customer team, employee, contractor or commercial deployment is represented as having performed this work.
+The engineering described here is Aleksandar Momchev's own work on an independent project.
 
 ## Project Status and Boundaries
 
@@ -1410,7 +1410,6 @@ WaveFibs is:
 
 - an independent personal project
 - non-commercial
-- pre-revenue
 - technically active in several workflow areas
 - hosted using a hybrid architecture
 - externally hosted at the public website layer
